@@ -1,0 +1,6 @@
+Nombre;Apellido;Edad
+Leonardo;Romero;35
+Santiago;Perez;27
+Armando;Paredes;61
+Esteban;Quito;50
+Rosa;Meltrozo;48

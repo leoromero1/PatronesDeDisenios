@@ -1,0 +1,5 @@
+nombre;apellido;edad
+leo;romero;35
+benja;romero;15
+soledad;boscherino;33
+juan;perez;12
